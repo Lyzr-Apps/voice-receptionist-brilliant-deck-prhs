@@ -1,0 +1,44 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "Inbound Call",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "voice_receptionist_agent",
+        "type": "Agent",
+        "label": "Voice Receptionist Agent",
+        "nodeCategory": "agent",
+        "agent_id": "698f0aa7c2f68c3086997b82",
+        "agent_type": "voice",
+        "has_knowledge_base": true,
+        "rag_id": "698f0a947049059138db0069",
+        "voice_config": {
+          "initiator": "human",
+          "message": "",
+          "language": "en",
+          "voice": "sage"
+        }
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Call Completed",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "voice_receptionist_agent"
+      },
+      {
+        "source": "voice_receptionist_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

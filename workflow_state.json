@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "voice_receptionist_agent": {
+      "agent_id": "698f0aa7c2f68c3086997b82",
+      "name": "Voice Receptionist Agent",
+      "type": "voice",
+      "has_knowledge_base": true,
+      "rag_id": "698f0a947049059138db0069",
+      "voice_config": true
+    }
+  },
+  "knowledge_bases": {
+    "business_faqs_kb": {
+      "rag_id": "698f0a947049059138db0069",
+      "name": "business_faqs_kb"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "698f0aa7c2f68c3086997b82",
+  "description": "Professional voice AI that answers inbound calls, schedules appointments by collecting caller preferences, and answers common business questions using the knowledge base. Maintains formal, courteous tone throughout interactions.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

@@ -1,0 +1,13 @@
+Voice AI Receptionist UI build complete.
+
+Files modified:
+- /app/nextjs-project/app/globals.css - Heritage Dark theme applied
+- /app/nextjs-project/app/page.tsx - Complete 3-screen admin dashboard
+
+Features:
+1. Dashboard: Stat cards, live voice call testing (WebSocket), call log table
+2. Knowledge Base: Document upload/delete via ragKnowledgeBase, FAQ entries, category sidebar
+3. Settings: Business profile, voice config, appointment settings with localStorage persistence
+4. Sidebar navigation with active state highlighting
+5. Sample Data toggle for demo mode
+6. Agent info panel at bottom of each screen
